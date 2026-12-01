@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yashhasan570.github.io/web-demo/sitemap.xml
