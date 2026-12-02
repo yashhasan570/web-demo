@@ -17,7 +17,7 @@ body{font-family:'Inter',sans-serif;color:#173035;line-height:1.7;background:#f4
 .step{display:none;animation:fade .3s ease}
 .step.on{display:block}
 @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-.lbl{color:#12888f;font-size:.85rem;font-weight:700;margin:20px 0 10px}
+.lbl{display:block;color:#12888f;font-size:.85rem;font-weight:700;margin:20px 0 10px}
 .chips{display:flex;flex-wrap:wrap;gap:10px}
 .chip{border:1px solid #b8dcd9;background:#fff;color:#173035;padding:9px 18px;border-radius:24px;cursor:pointer;font-size:.95rem;user-select:none}
 .chip:hover{border-color:#12888f}
@@ -45,7 +45,7 @@ select{width:100%;background:#fff;border:1px solid #b8dcd9;border-radius:10px;pa
 <div class="top"><h1>Book an appointment online</h1><p>Suniti Dental Care &middot; Dhanmondi 27, Dhaka &middot; 01700-000000</p></div>
 <div class="wrap">
 <div id="s1" class="step on">
-<div class="lbl">Which service?</div>
+<label class="lbl" for="svc">Which service?</label>
 <select id="svc">
 <option>Dental checkup</option>
 <option>Scaling &amp; polishing</option>
@@ -56,7 +56,7 @@ select{width:100%;background:#fff;border:1px solid #b8dcd9;border-radius:10px;pa
 <option>Braces consultation</option>
 <option>Whitening</option>
 </select>
-<div class="lbl">Which day?</div>
+<label class="lbl" for="date">Which day?</label>
 <input type="date" id="date">
 <div class="nav"><button class="btn" onclick="go(2)">Next</button></div>
 </div>
@@ -67,10 +67,10 @@ select{width:100%;background:#fff;border:1px solid #b8dcd9;border-radius:10px;pa
 </div>
 <div id="s3" class="step">
 <div class="lbl">Your details</div>
-<input id="nm" placeholder="Patient name">
+<input id="nm" placeholder="Patient name" aria-label="Patient name">
 <div class="lbl" style="margin-top:12px"></div>
-<div class="row2" style="display:grid;grid-template-columns:1fr 1fr;gap:12px"><input id="ph" placeholder="Mobile number"><input id="ag" placeholder="Age"></div>
-<div class="lbl">What's the problem? (optional)</div>
+<div class="row2" style="display:grid;grid-template-columns:1fr 1fr;gap:12px"><input id="ph" placeholder="Mobile number" aria-label="Mobile number"><input id="ag" placeholder="Age" aria-label="Age"></div>
+<label class="lbl" for="rq">What's the problem? (optional)</label>
 <textarea id="rq" placeholder="e.g. Upper molar aches with cold…"></textarea>
 <div class="recap" id="recap"></div>
 <div class="nav"><button class="btn ghost" onclick="go(2)">Back</button> <button class="btn" onclick="finish()">Confirm appointment</button></div>

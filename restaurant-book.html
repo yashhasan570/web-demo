@@ -17,7 +17,7 @@ body{font-family:'Inter',sans-serif;color:#2a1a12;line-height:1.7;background:#ff
 .step{display:none;animation:fade .3s ease}
 .step.on{display:block}
 @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-.lbl{color:#b3362e;font-size:.85rem;font-weight:700;margin:20px 0 10px}
+.lbl{display:block;color:#b3362e;font-size:.85rem;font-weight:700;margin:20px 0 10px}
 .chips{display:flex;flex-wrap:wrap;gap:10px}
 .chip{border:1px solid #e8c8b8;background:#fff;color:#2a1a12;padding:9px 18px;border-radius:24px;cursor:pointer;font-size:.95rem;user-select:none}
 .chip:hover{border-color:#b3362e}
@@ -54,7 +54,7 @@ select{width:100%;background:#fff;border:1px solid #e8c8b8;border-radius:10px;pa
 </div>
 <div class="lbl">How many? (for a table)</div>
 <div class="chips" id="party"></div>
-<div class="lbl">Which day?</div>
+<label class="lbl" for="date">Which day?</label>
 <input type="date" id="date">
 <div class="nav"><button class="btn" onclick="go(2)">Next</button></div>
 </div>
@@ -65,9 +65,9 @@ select{width:100%;background:#fff;border:1px solid #e8c8b8;border-radius:10px;pa
 </div>
 <div id="s3" class="step">
 <div class="lbl">Your details</div>
-<div class="row2"><input id="nm" placeholder="Name"><input id="ph" placeholder="Mobile number"></div>
+<div class="row2"><input id="nm" placeholder="Name" aria-label="Name"><input id="ph" placeholder="Mobile number" aria-label="Mobile number"></div>
 <div class="lbl" style="margin-top:12px"></div>
-<textarea id="rq" placeholder="Special requests (optional): what you'd like, how many packs, delivery address…"></textarea>
+<textarea id="rq" placeholder="Special requests (optional): what you'd like, how many packs, delivery address…" aria-label="Special requests"></textarea>
 <div class="recap" id="recap"></div>
 <div class="nav"><button class="btn ghost" onclick="go(2)">Back</button> <button class="btn" onclick="finish()">Confirm</button></div>
 <div class="note">Demo booking &mdash; sample data only, not the restaurant's live system.</div>
