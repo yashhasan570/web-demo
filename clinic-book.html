@@ -97,5 +97,6 @@ function renderSlots(){const ds=st.d=el('date').value||new Date().toISOString().
 function recap(){const d=new Date(st.d+'T12:00:00');const days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];el('recap').innerHTML='<b>'+el('svc').value+'</b> &middot; '+days[d.getDay()]+' &middot; <b>'+st.t+'</b>'}
 function finish(){const n=el('nm').value.trim(),p=el('ph').value.trim();if(!n||!p){alert('Please add the patient name and mobile number.');return}const d=new Date(st.d+'T12:00:00');const days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];const cd='SDC-'+Math.random().toString(36).slice(2,6).toUpperCase();el('dn').textContent=n+' — '+el('svc').value+', '+days[d.getDay()]+', '+st.t;el('cd').textContent=cd;go(4)}
 </script>
+<footer style="text-align:center;color:#5a7a7e;font-size:.8rem;padding:8px 16px 40px">Preview by Md. Khalid Hasan, freelance web designer</footer>
 </body>
 </html>

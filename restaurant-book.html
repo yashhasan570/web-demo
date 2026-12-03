@@ -94,5 +94,6 @@ function renderSlots(){const w=new Date((st.d||new Date().toISOString().slice(0,
 function recap(){const d=new Date(st.d+'T12:00:00');const days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];el('recap').innerHTML='<b>'+st.mode+'</b>'+(st.mode=='Book a table'?' &middot; <b>'+st.p+' guests</b>':'')+' &middot; '+days[d.getDay()]+' &middot; <b>'+st.t+'</b>'}
 function finish(){const n=el('nm').value.trim(),p=el('ph').value.trim();if(!n||!p){alert('Please add your name and mobile number to confirm.');return}const d=new Date(st.d+'T12:00:00');const days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];const cd='PBH-'+Math.random().toString(36).slice(2,6).toUpperCase();el('dn').textContent=n+(st.mode=='Book a table'?', table for '+st.p:'')+' — '+days[d.getDay()]+', '+st.t;el('cd').textContent=cd;go(4)}
 </script>
+<footer style="text-align:center;color:#7a6a60;font-size:.8rem;padding:8px 16px 40px">Preview by Md. Khalid Hasan, freelance web designer</footer>
 </body>
 </html>
