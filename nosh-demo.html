@@ -91,14 +91,14 @@ footer{padding:36px 5vw;color:#666;font-size:.85rem;border-top:1px solid #1d1d1d
     <h2 style="margin-top:0">Reserve a table</h2>
     <form id="rform" onsubmit="return doBook(event)">
       <div class="grid2">
-        <div class="field"><label>Full name</label><input id="rn" required placeholder="Your name"></div>
-        <div class="field"><label>Phone</label><input id="rp" required placeholder="01XXX-XXXXXX"></div>
+        <div class="field"><label for="rn">Full name</label><input id="rn" required placeholder="Your name"></div>
+        <div class="field"><label for="rp">Phone</label><input id="rp" required placeholder="01XXX-XXXXXX"></div>
       </div>
       <div class="grid2">
-        <div class="field"><label>Date</label><input id="rd" type="date" required></div>
-        <div class="field"><label>Guests</label><select id="rg"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>8+</option></select></div>
+        <div class="field"><label for="rd">Date</label><input id="rd" type="date" required></div>
+        <div class="field"><label for="rg">Guests</label><select id="rg"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>8+</option></select></div>
       </div>
-      <div class="field"><label>Time</label><select id="rt"><option>12:00 PM</option><option>1:00 PM</option><option>2:00 PM</option><option>6:00 PM</option><option>7:00 PM</option><option>8:00 PM</option><option>9:00 PM</option><option>10:00 PM</option></select></div>
+      <div class="field"><label for="rt">Time</label><select id="rt"><option>12:00 PM</option><option>1:00 PM</option><option>2:00 PM</option><option>6:00 PM</option><option>7:00 PM</option><option>8:00 PM</option><option>9:00 PM</option><option>10:00 PM</option></select></div>
       <button class="btn btn-gold" style="width:100%" type="submit">Confirm reservation</button>
       <div class="confirm" id="ok"></div>
       <p class="mock-note">Concept preview — this shows how online table booking could work on NOSH's own website. The live system isn't connected yet.</p>
