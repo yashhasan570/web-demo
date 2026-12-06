@@ -44,11 +44,11 @@ footer b{color:#99a}
 <section><h2>Visit us</h2><div class="grid"></div></section>
 <section><h2>Plan a visit</h2>
 <form class="form" onsubmit="return show(event)">
-<div class="grid" style="gap:0"><div style="padding-right:6px"><label>Your name</label><input required placeholder="Full name"></div>
-<div><label>Phone</label><input required placeholder="01XXX-XXXXXX"></div></div>
-<div class="grid" style="gap:0;margin-top:4px"><div style="padding-right:6px"><label>Date</label><input type="date" required></div>
-<div><label>Time</label><input type="time" required></div></div>
-<label>Guests</label><select><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8+</option></select>
+<div class="grid" style="gap:0"><div style="padding-right:6px"><label for="your-name">Your name</label><input id="your-name" required placeholder="Full name"></div>
+<div><label for="phone">Phone</label><input id="phone" required placeholder="01XXX-XXXXXX"></div></div>
+<div class="grid" style="gap:0;margin-top:4px"><div style="padding-right:6px"><label for="date">Date</label><input id="date" type="date" required></div>
+<div><label for="time">Time</label><input id="time" type="time" required></div></div>
+<label for="guests">Guests</label><select id="guests"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8+</option></select>
 <button class="btn" type="submit">Request reservation</button>
 <p class="note">Concept preview: on the live site, reservation requests reach Tagore Terrace instantly.</p></form></section>
 <footer><b>Tagore Terrace · House 44, Road 12, Banani, Dhaka 1212</b><br>Phone 01714-070077 · Open daily 10:00 AM - 10:00 PM · <a style='color:#c084fc' href='https://www.google.com/maps/search/?api=1&query=Tagore+Terrace%2C+House+44+Rd+12%2C+Dhaka+1212%2C+Bangladesh&query_place_id=ChIJLd5Jj1XHVTcRzG9yrsmNgs4'>Google Maps</a><br><br>This is a website concept built for Tagore Terrace from public listing details. Preview by Md. Khalid Hasan, freelance web designer.</footer>
